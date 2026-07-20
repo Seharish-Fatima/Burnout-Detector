@@ -6,6 +6,8 @@ No corporate wellness fluff.
 No “just meditate more” nonsense.  
 Just a structured signal when your nervous system is quietly plotting rebellion.
 
+🔗 **Live app:** [burnoutdetector.streamlit.app](https://burnoutdetector.streamlit.app/)
+
 ---
 
 ## 🚀 What It Does
